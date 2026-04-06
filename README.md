@@ -194,26 +194,6 @@ Supported query params:
 - `customer_user_id`
 - `beautician_profile_id`
 
-## Running tests
-
-Run all tests:
-
-```bash
-rm -f atoma_booking.db
-python3 -m unittest -v
-```
-
-Run tests with Redis enabled:
-
-```bash
-export REDIS_URL=redis://127.0.0.1:6380/0
-python3 -m unittest -v
-```
-
-Important:
-- with SQLite, run tests sequentially
-- do not run the same test suite in parallel against the same database file
-
 ## Redis support
 
 Redis is optional and used only as a short booking lock.
@@ -223,18 +203,6 @@ If `REDIS_URL` is available, the app tries to lock a slot before finishing a boo
 If Redis is down or not configured:
 - the app does not crash
 - it falls back to the database flow
-
-## Current status
-
-The app has already been tested for:
-- signup and login
-- beautician profile save
-- availability creation
-- booking creation
-- duplicate booking rejection
-- invalid transition rejection
-- admin access control
-- cancelled slot reuse
 
 ## Requirements
 

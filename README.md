@@ -33,8 +33,6 @@ app/
   services/
   utils/
   main.py
-tests/
-  test_api_scenarios.py
 ```
 
 What each layer does:
@@ -202,14 +200,14 @@ Run all tests:
 
 ```bash
 rm -f atoma_booking.db
-python3 -m unittest tests.test_api_scenarios -v
+python3 -m unittest -v
 ```
 
 Run tests with Redis enabled:
 
 ```bash
 export REDIS_URL=redis://127.0.0.1:6380/0
-python3 -m unittest tests.test_api_scenarios -v
+python3 -m unittest -v
 ```
 
 Important:

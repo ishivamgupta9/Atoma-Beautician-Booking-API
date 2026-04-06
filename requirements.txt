@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite
+pydantic
+python-jose[cryptography]
+passlib
+email-validator
+redis
